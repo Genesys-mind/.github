@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Genesys Mind</title>
+  <desc id="desc">Artificial intelligence and software engineering. A dark blue banner with interconnected luminous geometric nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101D"/><stop offset=".58" stop-color="#101B32"/><stop offset="1" stop-color="#15172C"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#53E4CB"/><stop offset="1" stop-color="#9B8CFF"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#6075D9" stop-opacity=".23"/><stop offset="1" stop-color="#6075D9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#C3DAFF" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="328" rx="26" fill="url(#bg)" stroke="#344158"/>
+  <rect x="2" y="2" width="1196" height="326" rx="25" fill="url(#grid)"/>
+  <ellipse cx="944" cy="158" rx="275" ry="165" fill="url(#halo)"/>
+  <g fill="none" stroke="#647999" stroke-opacity=".36" stroke-width="1.5">
+    <path d="M768 80 L835 37 L925 62 L1018 29 L1112 90 L1148 174 L1101 264 L1010 296 L921 267 L825 296 L759 225 Z"/>
+    <path d="M768 80L837 137L835 37M837 137L925 62L947 162L1018 29M925 62L1049 124L1112 90M1049 124L1148 174L1078 214L1101 264M947 162L1078 214L1010 296M947 162L921 267L825 296M837 137L759 225L865 231L921 267M865 231L947 162"/>
+    <path d="M837 137L947 162L1049 124L1078 214L921 267L865 231Z"/>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="2.4" opacity=".95">
+    <path d="M768 80L837 137L947 162L1049 124L1112 90M947 162L865 231L921 267M947 162L1078 214L1101 264"/>
+    <circle cx="947" cy="162" r="25" stroke-opacity=".35"/>
+    <circle cx="947" cy="162" r="43" stroke-opacity=".13"/>
+  </g>
+  <g fill="#98A9C9">
+    <circle cx="835" cy="37" r="3"/><circle cx="925" cy="62" r="4"/><circle cx="1018" cy="29" r="3"/><circle cx="1148" cy="174" r="3.5"/><circle cx="1010" cy="296" r="3"/><circle cx="825" cy="296" r="3"/><circle cx="759" cy="225" r="4"/>
+  </g>
+  <g fill="url(#accent)">
+    <circle cx="768" cy="80" r="5"/><circle cx="837" cy="137" r="6"/><circle cx="947" cy="162" r="11"/><circle cx="1049" cy="124" r="6"/><circle cx="1112" cy="90" r="5"/><circle cx="1078" cy="214" r="6"/><circle cx="1101" cy="264" r="5"/><circle cx="865" cy="231" r="6"/><circle cx="921" cy="267" r="5"/>
+  </g>
+  <g transform="translate(62 50)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="40" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="0" y="42" fill="#95B5CC" font-size="13" font-weight="700" letter-spacing="3">INTELLIGENCE · ENGINEERING · INNOVATION</text>
+    <text x="-3" y="127" fill="#F4F8FF" font-size="75" font-weight="700" letter-spacing="-3">Genesys<tspan fill="#66E4D5"> Mind</tspan></text>
+    <text x="0" y="178" fill="#D2DDF0" font-size="24">Artificial intelligence. Thoughtful software.</text>
+    <text x="0" y="212" fill="#92A7C0" font-size="18">Building technology for a more intelligent future.</text>
+  </g>
+</svg>
